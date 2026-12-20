@@ -6,7 +6,7 @@ exports.getExpenses = async (req, res) => {
   const filter = {};
 
   if (category) filter.category = category;
-  if (search) filter.title = { $regex: search, $options: 'i' };
+  if (search) filter.title = { $regex: search.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), $options: 'i' };
   if (month) {
     const [y, m] = month.split('-').map(Number);
     filter.date = { $gte: new Date(y, m - 1, 1), $lt: new Date(y, m, 1) };
