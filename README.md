@@ -10,7 +10,7 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-9%20passing-brightgreen)
 
-[🎥 Watch the demo](TODO-demo-link) · [🐛 Report a bug](https://github.com/surajqwert/expense-tracker/issues)
+[🐛 Report a bug](https://github.com/surajqwert/expense-tracker/issues)
 
 <img src="docs/light.png" alt="Light mode" width="48%" />
 <img src="docs/dark.png" alt="Dark mode" width="48%" />
